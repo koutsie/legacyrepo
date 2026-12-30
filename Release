@@ -1,0 +1,33 @@
+Origin: koutsie's repo
+Label: koutsie's repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64
+Components: main
+Description: Tweaks for iPhone OS 3 and iOS 4 to 15
+Date: Wed, 30 Dec 2026 18:29:28 GMT
+MD5Sum:
+ 274ee84d590a828066404f5f193bdf4d 17179 Packages
+ 6ee47ec52d2a9d1853606b2c83537329 4832 Packages.gz
+ cbb0ada98df0d85a789789de69fd6a2a 4571 Packages.bz2
+ 4f07bd9f812ac9c98b24c2cea90a9573 4427 Packages.lzma
+ 03ac7f2e61295f7b9f3d128980b21b2b 4468 Packages.xz
+ 13f7d97eac5c123ba8c127f8e5109913 4468 Packages.zst
+ 63bd36f83f76f9db5fabedc080c7dacd 9694 Packages.diff/Index
+SHA1:
+ 300012b2342371b849cffaa8cbc9b29e93c69a48 17179 Packages
+ 9ea5ac00b7400b158ed10c9b812af7be1cf4a980 4832 Packages.gz
+ 3f734f3c4574e74387ffae4731681da13c60a85c 4571 Packages.bz2
+ d2b8c1fc0e433c7c698353925b5a1ae09f7dcece 4427 Packages.lzma
+ 97f4bd1ef90ab5a73c6cb8c72d135d4c3ecf4b22 4468 Packages.xz
+ 8c6c05ce014b6137775e756af55d2568c8efeb15 4468 Packages.zst
+ 62f52096efca0618a76f41bc58a2d9cec0e28421 9694 Packages.diff/Index
+SHA256:
+ 0b588441631046db5c25a6b4c49f9f8f1e0c1b1fad978c10887c892678573a7c 17179 Packages
+ e355aa256f2c6130f3c195635489844aa5bb3bd616a49ba0e9ee0a2c2777373f 4832 Packages.gz
+ 42981af93a55f1de353507617c9ac96793a154e10b76ed7927b763eb92c09e4a 4571 Packages.bz2
+ e5a3bb06470ebe9a9374fe1da7ae53926368f7c8fa75d33efbb01d90bed1f62f 4427 Packages.lzma
+ de2bdec30e179a74e4c7471811d8dfc27b9188961f237d9015a15e9eb3bed38a 4468 Packages.xz
+ 511b19b5f8f5dabac3200185618e08f65ff5c3b123ab6821f1873a7679e7dc90 4468 Packages.zst
+ 2c4a644d4c3fb0b8f33b9207dca79cebd29ddeb2131e4bfeb6747149d6ece227 9694 Packages.diff/Index
